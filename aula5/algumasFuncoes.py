@@ -61,6 +61,15 @@ print(math.exp(2))
 # A função math.log() calcula o logaritmo natural (base e) de um número
 print(math.log(1000, 10))  # Calcula o logaritmo de 1000 na base 10, retornando 3.0
 
+# A função .strip() remove os espaços em branco do início e do final de uma string
+print("           espaço             ".strip())
+
+# A função .replace() substitui uma substring por outra em uma string
+texto = "Python é uma linguagem de programação"
+print(texto.replace("Python", "Java"))  # Substitui a palavra "Python" por "Java" na string
+
+
+
 # help()  # Exibe a documentação de uma função ou objeto
 
 print()  # Imprime uma mensagem no console
