@@ -1,1 +1,1 @@
-# Constru-o-de-Sistemas-inteligentes
+#Esse repositório aborda estudos no Senac Tech referente ao curso Construção de sistemas inteligentes
